@@ -1,6 +1,7 @@
 # Ahmed Farah
 
-I'm Ahmed, a Systems Engineer in London and the founder of [Optomate](https://www.optomate.co.uk/). I help small businesses transform with AI. I've worked at startups, scaleups and enterprises, led AI rollouts across departments, and specialise in security and IAM.
+I'm Ahmed, a Systems Engineer in London and the founder of [Optomate](https://www.optomate.co.uk/).
+I've worked at startups, scaleups and enterprises, led AI rollouts across departments, and specialise in security and IAM.
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-farah-it/) · [optomate.co.uk](https://www.optomate.co.uk/)
 
