@@ -24,9 +24,16 @@ The app of Masjid Daar us Sunnah in Acton, London. Live on [iOS](https://apps.ap
 
 ### [Daily Edge AI](https://github.com/afarah101/daily-edge-ai)
 
-A daily AI news email and [website](https://agent-builder-daily.vercel.app). Agents find and write the stories. Automated checks compare each story with its source before it is published.
+A daily AI news [website](https://agent-builder-daily.vercel.app) and a weekday email that run on a schedule.
 
-`Python` `LangGraph` `Langfuse` `Groq` `GitHub Actions`
+- **Pipelines:** LangGraph pipelines read 18 news sources and arXiv, then score and summarise each story.
+- **Fact checks:** ten rule checks in Python, then a Gemini judge that compares each summary with its source. A story that fails is held back.
+- **Prompt injection defence:** the judge treats source text as data, between random markers for each request.
+- **Observability:** Langfuse traces model calls, tokens and quality scores. A health agent sends an email alert when it finds a fault.
+- **Cost control:** a 7-day response cache, fallback models and free API tiers.
+- **CI/CD:** GitHub Actions runs the schedule, the tests and an AI code review.
+
+`Python` `LangGraph` `Langfuse` `Groq` `Gemini` `GitHub Actions` `Vercel`
 
 ## Tools
 
