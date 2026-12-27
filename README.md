@@ -1,26 +1,34 @@
 # Ahmed Farah
 
-I'm a Systems Engineer in London and the founder of [Optomate](https://www.optomate.co.uk/). I help small businesses use AI. I specialise in security and IAM.
+I'm Ahmed, a Systems Engineer in London and the founder of [Optomate](https://www.optomate.co.uk/). I help small businesses transform with AI. I've worked at startups, scaleups and enterprises, led AI rollouts across departments, and specialise in security and IAM.
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-farah-it/) · [optomate.co.uk](https://www.optomate.co.uk/)
 
 ## Selected work
 
 The code for these projects is private. I can talk through how each one works.
 
-**[Daily Edge AI](https://agent-builder-daily.vercel.app)**: a daily AI news email and website.
-Agents find and write the stories. Automated checks compare each story with its source before it is published.
+### [Daar us Sunnah app](https://github.com/afarah101/daar-us-sunnah-app)
+
+The app of Masjid Daar us Sunnah in Acton, London. Live on [iOS](https://apps.apple.com/app/id6770364527) and [Android](https://play.google.com/store/apps/details?id=com.dusunnah.app).
+
+- **Firebase backend:** Firestore, Storage and scheduled Cloud Functions, with role-based security rules.
+- **Automated notifications:** the server sends prayer, lesson, event and live audio alerts. A marker for each prayer alert prevents duplicates.
+- **Qurʾān reader:** Arabic with English translation, full-text search, and audio that follows each verse.
+- **YouTube:** three channels in the app. A scheduled job finds new videos and notifies users.
+- **Articles:** a live feed from the masjid's WordPress site, with an in-app reader and an offline list.
+- **AI timetable import:** a vision model reads a photo of the prayer timetable. Code then checks the times against the position of the sun.
+- **Native widgets:** home screen on both platforms, and lock screen on iOS.
+
+`React Native` `Expo` `Firebase` `Cloud Functions` `Swift` `Groq` `PostHog`
+
+### [Daily Edge AI](https://github.com/afarah101/daily-edge-ai)
+
+A daily AI news email and [website](https://agent-builder-daily.vercel.app). Agents find and write the stories. Automated checks compare each story with its source before it is published.
+
 `Python` `LangGraph` `Langfuse` `Groq` `GitHub Actions`
-
-**Daar us Sunnah app**: the app of Masjid Daar us Sunnah in Acton, London, for [iOS](https://apps.apple.com/app/id6770364527) and [Android](https://play.google.com/store/apps/details?id=com.dusunnah.app).
-Prayer times, reminders, events, the Qurʾān and home screen widgets. The masjid team manages the content from an admin panel.
-`React Native` `Expo` `Firebase` `Swift`
-
-
 
 ## Tools
 
 - **Identity and devices:** Okta, SAML, SSO, SCIM, Google Workspace, Workspace ONE, macOS
 - **AI and automation:** Python, LangGraph, Langfuse, Groq, GitHub Actions
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ahmed-farah-it/) · [optomate.co.uk](https://www.optomate.co.uk/)
