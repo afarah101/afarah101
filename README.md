@@ -14,9 +14,7 @@ Agents find and write the stories. Automated checks compare each story with its 
 Prayer times, reminders, events, the Qurʾān and home screen widgets. The masjid team manages the content from an admin panel.
 `React Native` `Expo` `Firebase` `Swift`
 
-**AI audit platform**: a prototype for internal audit teams, with dummy data only.
-The AI drafts and the auditor decides. Each AI statement links to its source, and an append-only trail records the work.
-`Python` `FastAPI` `Next.js` `PostgreSQL`
+
 
 ## Tools
 
