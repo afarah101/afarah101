@@ -5,10 +5,6 @@ I've worked at startups, scaleups and enterprises, led AI rollouts across depart
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-farah-it/) · [optomate.co.uk](https://www.optomate.co.uk/)
 
-## Selected work
-
-The code for these projects is private. I can talk through how each one works.
-
 ### [Daar us Sunnah app](https://github.com/afarah101/daar-us-sunnah-app)
 
 The app of Masjid Daar us Sunnah in Acton, London. Live on [iOS](https://apps.apple.com/app/id6770364527) and [Android](https://play.google.com/store/apps/details?id=com.dusunnah.app).
