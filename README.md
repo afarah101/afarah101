@@ -1,9 +1,9 @@
 # Ahmed Farah
 
-I'm Ahmed, a Systems Engineer in London and the founder of [Optomate](https://www.optomate.co.uk/).
+I'm Ahmed, a Systems Engineer in London.
 I've worked at startups, scaleups and enterprises, led AI rollouts across departments, and specialise in security and IAM.
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-farah-it/) · [optomate.co.uk](https://www.optomate.co.uk/)
+[LinkedIn](https://www.linkedin.com/in/ahmed-farah-it/) ·
 
 ### [Daar us Sunnah app](https://github.com/afarah101/daar-us-sunnah-app)
 
